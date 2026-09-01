@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+  background: #0a0d10;
+}
+
+body {
+  color: #c9d1d9;
+  font-feature-settings: "tnum" 1;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #242e37 #0e1318;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0e1318;
+}
+::-webkit-scrollbar-thumb {
+  background: #242e37;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2f3d49;
+}
+
+.status-cell[data-status="NEW"] {
+  color: #6b7684;
+}
+.status-cell[data-status="PARTIAL"] {
+  color: #e0a72c;
+}
+.status-cell[data-status="FILLED"] {
+  color: #1fbf75;
+}
+.status-cell[data-status="CANCELLED"] {
+  color: #6b7684;
+  text-decoration: line-through;
+}
+.status-cell[data-status="REJECTED"] {
+  color: #e5484d;
+}

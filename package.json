@@ -1,0 +1,47 @@
+{
+  "name": "marketview",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:feed": "tsx server/feed-server.ts",
+    "dev:web": "next dev",
+    "dev": "concurrently -k -n FEED,WEB -c yellow,cyan \"npm:dev:feed\" \"npm:dev:web\"",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "bench": "tsx scripts/measure-fps.ts"
+  },
+  "dependencies": {
+    "next": "15.5.25",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "zustand": "^5.0.3",
+    "@tanstack/react-virtual": "^3.11.2",
+    "jose": "^5.9.6",
+    "bcryptjs": "^2.4.3",
+    "ws": "^8.18.0",
+    "clsx": "^2.1.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "@types/node": "^22.10.7",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/ws": "^8.5.13",
+    "tailwindcss": "^3.4.17",
+    "postcss": "^8.5.1",
+    "autoprefixer": "^10.4.20",
+    "tsx": "^4.19.2",
+    "concurrently": "^9.1.2",
+    "vitest": "^3.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^25.0.1",
+    "@playwright/test": "^1.49.1",
+    "eslint": "^9.19.0",
+    "eslint-config-next": "15.5.25"
+  }
+}
