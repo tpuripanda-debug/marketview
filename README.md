@@ -1,5 +1,7 @@
 # Marketview — Real-Time Trading Operations Console
 
+**Live demo:** https://tpuripanda-marketview.vercel.app (sign in with any demo account below). The hosted build runs the same market simulator in a Web Worker instead of the Node WebSocket server (`NEXT_PUBLIC_FEED_MODE=worker`), since serverless hosting has no long-lived socket process.
+
 A trading operations console: a live order blotter, a depth-of-book
 ladder, positions/P&L, and a risk view with a maker-checker approval flow
 gating limit overrides. Built as a portfolio project targeting the bar a
